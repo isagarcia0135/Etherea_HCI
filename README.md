@@ -12,7 +12,6 @@ Prototipo navegable de **Etherea**, una aplicación con inteligencia artificial 
 - [Funcionalidades](#-funcionalidades)
 - [Flujo de navegación](#-flujo-de-navegación)
 - [Evaluación con usuarios](#-evaluación-con-usuarios)
-- [Estructura del repositorio](#-estructura-del-repositorio)
 - [Cómo ver el prototipo](#-cómo-ver-el-prototipo)
 - [Autores](#-autores)
 
